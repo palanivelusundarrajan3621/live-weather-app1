@@ -1,0 +1,137 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to top, #eef2f3, #8e9eab);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+/* Dark mode */
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+
+/* Dynamic backgrounds by weather condition */
+body.weather-clear {
+  background: linear-gradient(to top, #fceabb, #f8b500);
+}
+
+body.weather-clouds {
+  background: linear-gradient(to top, #d7d2cc, #304352);
+}
+
+body.weather-rain {
+  background: linear-gradient(to top, #4e54c8, #8f94fb);
+}
+
+body.weather-snow {
+  background: linear-gradient(to top, #e6dada, #274046);
+}
+
+body.weather-thunderstorm {
+  background: linear-gradient(to top, #0f2027, #203a43, #2c5364);
+}
+
+body.weather-drizzle {
+  background: linear-gradient(to top, #74ebd5, #acb6e5);
+}
+
+body.weather-mist {
+  background: linear-gradient(to top, #606c88, #3f4c6b);
+}
+
+/* Layout */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+.controls {
+  margin: 10px 0;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+/* Inputs and buttons */
+input {
+  padding: 10px;
+  width: 60%;
+  max-width: 300px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Weather data boxes */
+.weather-box,
+.forecast-box {
+  margin-top: 20px;
+}
+
+.weather-box img {
+  width: 80px;
+  height: 80px;
+}
+
+.forecast-day {
+  display: inline-block;
+  background: white;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  width: 100px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: background 0.3s;
+}
+
+/* Dark mode forecast cards */
+body.dark .forecast-day {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* Forecast icons */
+.forecast-day img {
+  width: 50px;
+  height: 50px;
+}
+
+/* Responsive forecast cards */
+@media (max-width: 600px) {
+  .forecast-day {
+    width: 80px;
+  }
+}
+
+/* Loading indicator */
+#loading {
+  display: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #0078d4;
+  margin-top: 10px;
+}
+
+body.dark #loading {
+  color: #ffffff;
+}

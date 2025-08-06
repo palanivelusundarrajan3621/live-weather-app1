@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Weather App</title>
+  <link rel="icon" type="image/png" href="https://openweathermap.org/img/wn/01d.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌦️ Live Weather App</h1>
+    <p id="datetime"></p>
+
+     <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="controls">
+      <button onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+      <button onclick="toggleUnit()">🌡️ Switch to °F</button>
+      <button onclick="getWeatherByLocation()">📍 Use My Location</button>
+    </div>
+
+   
+
+    <div id="loading">Loading...</div>
+
+    <div id="weatherData" class="weather-box"></div>
+
+    <h2>5-Day Forecast</h2>
+    <div id="forecast" class="forecast-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
